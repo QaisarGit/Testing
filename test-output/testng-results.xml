@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-29T16:28:04 IST" name="Default suite" finished-at="2025-09-29T16:28:04 IST" duration-ms="37">
+    <groups>
+    </groups>
+    <test started-at="2025-09-29T16:28:04 IST" name="Default test" finished-at="2025-09-29T16:28:04 IST" duration-ms="37">
+      <class name="javaTesting.asd">
+        <test-method signature="clas()[pri:0, instance:javaTesting.asd@476aac9]" started-at="2025-09-29T16:28:04 IST" name="clas" finished-at="2025-09-29T16:28:04 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clas -->
+        <test-method signature="javaTesting()[pri:0, instance:javaTesting.asd@476aac9]" started-at="2025-09-29T16:28:04 IST" name="javaTesting" finished-at="2025-09-29T16:28:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- javaTesting -->
+      </class> <!-- javaTesting.asd -->
+      <class name="javaTesting.javaTesting">
+        <test-method signature="javaTesting()[pri:0, instance:javaTesting.javaTesting@4b21844c]" started-at="2025-09-29T16:28:04 IST" name="javaTesting" finished-at="2025-09-29T16:28:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- javaTesting -->
+      </class> <!-- javaTesting.javaTesting -->
+      <class name="javaTesting.MyClass">
+        <test-method signature="inter()[pri:0, instance:javaTesting.MyClass@1b28f282]" started-at="2025-09-29T16:28:04 IST" name="inter" description="Interface" finished-at="2025-09-29T16:28:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inter -->
+      </class> <!-- javaTesting.MyClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
