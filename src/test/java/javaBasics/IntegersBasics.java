@@ -312,8 +312,9 @@ public class IntegersBasics {
 		int temp=Character.getNumericValue(dig);
 		System.out.println("temp value is == "+temp);
 		
-		System.out.println(dig += Math.pow(2, power)
-);
+		System.out.println(dig += Math.pow(2, power));
+		
+		System.out.println(dig += Math.pow(2, power));
 	}
 
 }
